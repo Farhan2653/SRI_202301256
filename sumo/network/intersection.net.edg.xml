@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-07-19T00:26:44.312781+05:30 by Eclipse SUMO netedit 1.27.1
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="D:\project\SRI_202301256\sumo\network\intersection.net.xml"/>
+    </input>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <netedit>
+        <new-network value="false"/>
+    </netedit>
+
+</neteditConfiguration>
+-->
+
+<edges version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <edge id="-E3" from="J6" to="J5" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="-E4" from="J7" to="J5" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="-E5" from="J8" to="J5" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="-E6" from="J9" to="J5" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="E3" from="J5" to="J6" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="E4" from="J5" to="J7" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="E5" from="J5" to="J8" priority="-1" numLanes="2" speed="13.89"/>
+    <edge id="E6" from="J5" to="J9" priority="-1" numLanes="2" speed="13.89"/>
+</edges>
